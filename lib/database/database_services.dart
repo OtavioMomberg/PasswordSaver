@@ -1,7 +1,6 @@
 import 'package:password_saver/models/password_model.dart';
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
-
 import '../models/theme_model.dart';
 
 class DatabaseServices {
